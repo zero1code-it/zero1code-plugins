@@ -15,3 +15,7 @@ Il catalogo punta a commit fissati (pinned) di questo repository. Ogni modifica 
 ## Stato
 
 In costruzione, nessun plugin pubblicato.
+
+## Licenza
+
+MIT, vedi `LICENSE`. I server MCP di terze parti usati dai plugin mantengono la loro licenza, indicata nella scheda di ogni plugin.
