@@ -1,9 +1,7 @@
 # Regole per gli agenti: repo `zero1code-plugins`
 
-1. Un plugin è codice eseguibile con i permessi dell'app. Ogni nuovo plugin o modifica passa da una revisione di sicurezza (subagente Opus) prima di entrare nell'indice.
-2. Server MCP e dipendenze di terzi solo con versioni esatte fissate, mai `latest`. Licenza verificata: nessuna AGPL nei plugin distribuiti senza l'ok di Marco.
-3. Le credenziali dell'utente restano solo sul suo PC (gestore credenziali di Windows). Mai nel repo, nell'indice o passando per il gateway.
-4. Ogni plugin ha `locale/it.json` con titolo e descrizione in italiano, e una sua scheda nella guida zero1code-guida (repo zero1code-skills).
-5. Connettori verso servizi esterni: le scritture rischiose (invio, cancellazione, merge) richiedono sempre la conferma esplicita dell'utente.
-6. L'indice è generato, mai modificato a mano.
-7. Commit e push solo su richiesta esplicita.
+1. Solo plugin e server MCP **ufficiali dei vendor**, così come li pubblicano: niente wrapper, modifiche, filtri o pacchetti nostri, anche piccoli (decisione di Marco del 3/12/2026). Noi selezioniamo e pubblichiamo e basta.
+2. Prima di pubblicarne uno: revisione di sicurezza (subagente Opus) del server del vendor e della sua licenza (nessuna AGPL senza l'ok di Marco).
+3. Ogni plugin pubblicato ha una scheda nella guida (skill `zero1code-guida`, repo `zero1code-skills`, `## Plugin`) che dice in chiaro: cosa fa, come si collega, che le scritture **non** chiedono conferma (l'app non ha un controllo sugli strumenti MCP) e che token e credenziali restano in chiaro sul PC (`.credentials.yaml` dell'harness). Mai credenziali nel repo o sul gateway.
+4. L'indice della scheda «Scopri» accetta solo pacchetti plugin dell'harness (npm o git): ci entra solo un plugin del genere pubblicato dal vendor stesso. Un server MCP ufficiale senza pacchetto si pubblica solo come scheda nella guida, con i passi per aggiungerlo da Impostazioni.
+5. Commit e push solo su richiesta esplicita.
